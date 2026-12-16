@@ -1,0 +1,26 @@
+name: Bug report
+description: Report a reproducible problem in a public release.
+labels: []
+body:
+  - type: markdown
+    attributes:
+      value: Do not include passwords, tokens, private recordings, personal information, or logs containing sensitive data.
+  - type: input
+    id: version
+    attributes:
+      label: Public release version
+      placeholder: Rig Pulse Alpha 0.0.85
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: What happened?
+      description: Include the expected result and steps to reproduce.
+    validations:
+      required: true
+  - type: textarea
+    id: context
+    attributes:
+      label: Relevant context
+      description: Share only information you are comfortable making public.

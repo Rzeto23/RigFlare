@@ -1,0 +1,10 @@
+name: Feature feedback
+description: Share a suggestion or feedback about RigFlare.
+body:
+  - type: textarea
+    id: feedback
+    attributes:
+      label: Feedback
+      description: Describe the need and the outcome you would like.
+    validations:
+      required: true
