@@ -3,15 +3,15 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/Rzeto23/RigFlare/releases/download/v0.2.1-alpha/RigFlare-0.2.1-alpha.exe"><img src="https://img.shields.io/badge/Download%20for%20Windows-7C3AED?style=for-the-badge&logo=windows&logoColor=white" alt="Download for Windows"></a>
-  <a href="https://github.com/Rzeto23/RigFlare/releases/tag/v0.2.1-alpha"><img src="https://img.shields.io/badge/Release%20Notes-6D28D9?style=for-the-badge" alt="Release Notes"></a>
+  <a href="https://github.com/Rzeto23/RigFlare/releases/download/v0.2.4-alpha-preview/RigFlare-0.2.4-alpha.exe"><img src="https://img.shields.io/badge/Download%20for%20Windows-7C3AED?style=for-the-badge&logo=windows&logoColor=white" alt="Download for Windows"></a>
+  <a href="https://github.com/Rzeto23/RigFlare/releases/tag/v0.2.4-alpha-preview"><img src="https://img.shields.io/badge/Release%20Notes-6D28D9?style=for-the-badge" alt="Release Notes"></a>
 </p>
 
 <h1 align="center">RigFlare™</h1>
 
 <p align="center">Performance monitoring, in-game overlays and replay tools for Windows.</p>
 
-**Current release: [RigFlare Alpha 0.2.1](https://github.com/Rzeto23/RigFlare/releases/tag/v0.2.1-alpha)** — alpha software. Hardware, games, Windows settings and capture compatibility can vary.
+**Current preview: [RigFlare 0.2.4-alpha](https://github.com/Rzeto23/RigFlare/releases/tag/v0.2.4-alpha-preview)** — manual download; alpha software. Hardware, games, Windows settings and capture compatibility can vary.
 
 ## Features
 
@@ -23,8 +23,8 @@
 
 ## Download and install
 
-1. Download [RigFlare-0.2.1-alpha.exe](https://github.com/Rzeto23/RigFlare/releases/download/v0.2.1-alpha/RigFlare-0.2.1-alpha.exe).
-2. Verify its SHA-256 checksum against [SHA256SUMS.txt](https://github.com/Rzeto23/RigFlare/releases/download/v0.2.1-alpha/SHA256SUMS.txt).
+1. Download [RigFlare-0.2.4-alpha.exe](https://github.com/Rzeto23/RigFlare/releases/download/v0.2.4-alpha-preview/RigFlare-0.2.4-alpha.exe).
+2. Verify its SHA-256 checksum against [SHA256SUMS.txt](https://github.com/Rzeto23/RigFlare/releases/download/v0.2.4-alpha-preview/SHA256SUMS.txt).
 3. Run the installer and approve the Windows prompts.
 4. Start RigFlare from the Start menu or desktop shortcut.
 
@@ -36,6 +36,9 @@ RigFlare targets 64-bit Windows and installs for the current user under `%LOCALA
 
 Registered installations check for updates at startup and every 12 hours.
 
+- **0.2.4-alpha is a manual-only preview:** the complete automatic update
+  handoff has not been validated for this release. Download it manually; it
+  will not be offered as an automatic update.
 - RigFlare shows the release changelog before installing.
 - Installation requires your approval.
 - The downloaded installer is verified against RigFlare's RSA public key.
@@ -43,18 +46,18 @@ Registered installations check for updates at startup and every 12 hours.
 
 If a future release is not offered automatically, download it manually from [GitHub Releases](https://github.com/Rzeto23/RigFlare/releases).
 
-## Upgrade from 0.2.0
+## Upgrade from 0.2.0 or 0.2.1
 
-1. Close RigFlare and OBS, including from the system tray.
-2. Verify that clips and settings are stored under your normal saved-data location.
-3. Run the 0.2.1-alpha installer.
+1. Stop recordings and close RigFlare and OBS, including from the system tray.
+2. Back up your settings, session history, clips and custom clip folders.
+3. Run the 0.2.4-alpha preview installer.
 4. Launch RigFlare and verify your settings and clips.
 
 The installer uses the existing public installation and keeps saved data at:
 
 `%LOCALAPPDATA%\GamePerformanceOverlay\Saved Data`
 
-Keep the 0.2.0 installation and a recent backup until the 0.2.1 installation is verified.
+Keep a recent backup until the 0.2.4 installation is verified.
 
 ## Upgrading from Rig Pulse 0.0.85
 
@@ -63,7 +66,7 @@ There is **no automatic migration** from 0.0.85.
 1. Exit Rig Pulse completely.
 2. Back up `%LOCALAPPDATA%\GamePerformanceOverlay` and any custom clip folders.
 3. Keep the existing 0.0.85 installation and files until the new installation is verified.
-4. Download and run the 0.2.1-alpha installer.
+4. Download and run the 0.2.4-alpha preview installer.
 5. Verify settings, history and clips before removing the legacy installation.
 
 The legacy 0.0.85 updater cannot discover 0.2.x releases. Do not delete the backup or old installation until the new version has been confirmed working.
