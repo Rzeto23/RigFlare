@@ -3,15 +3,15 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/Rzeto23/RigFlare/releases/download/v0.2.4-alpha-preview/RigFlare-0.2.4-alpha.exe"><img src="https://img.shields.io/badge/Download%20for%20Windows-7C3AED?style=for-the-badge&logo=windows&logoColor=white" alt="Download for Windows"></a>
-  <a href="https://github.com/Rzeto23/RigFlare/releases/tag/v0.2.4-alpha-preview"><img src="https://img.shields.io/badge/Release%20Notes-6D28D9?style=for-the-badge" alt="Release Notes"></a>
+  <a href="https://github.com/Rzeto23/RigFlare/releases/download/v0.2.4-alpha/RigFlare-0.2.4-alpha.exe"><img src="https://img.shields.io/badge/Download%20for%20Windows-7C3AED?style=for-the-badge&logo=windows&logoColor=white" alt="Download for Windows"></a>
+  <a href="https://github.com/Rzeto23/RigFlare/releases/tag/v0.2.4-alpha"><img src="https://img.shields.io/badge/Release%20Notes-6D28D9?style=for-the-badge" alt="Release Notes"></a>
 </p>
 
 <h1 align="center">RigFlare™</h1>
 
 <p align="center">Performance monitoring, in-game overlays and replay tools for Windows.</p>
 
-**Current preview: [RigFlare 0.2.4-alpha](https://github.com/Rzeto23/RigFlare/releases/tag/v0.2.4-alpha-preview)** — manual download; alpha software. Hardware, games, Windows settings and capture compatibility can vary.
+**Current preview: [RigFlare 0.2.4-alpha](https://github.com/Rzeto23/RigFlare/releases/tag/v0.2.4-alpha)** — alpha software. Hardware, games, Windows settings and capture compatibility can vary.
 
 ## Features
 
@@ -23,8 +23,8 @@
 
 ## Download and install
 
-1. Download [RigFlare-0.2.4-alpha.exe](https://github.com/Rzeto23/RigFlare/releases/download/v0.2.4-alpha-preview/RigFlare-0.2.4-alpha.exe).
-2. Verify its SHA-256 checksum against [SHA256SUMS.txt](https://github.com/Rzeto23/RigFlare/releases/download/v0.2.4-alpha-preview/SHA256SUMS.txt).
+1. Download [RigFlare-0.2.4-alpha.exe](https://github.com/Rzeto23/RigFlare/releases/download/v0.2.4-alpha/RigFlare-0.2.4-alpha.exe).
+2. Verify its SHA-256 checksum against [SHA256SUMS.txt](https://github.com/Rzeto23/RigFlare/releases/download/v0.2.4-alpha/SHA256SUMS.txt).
 3. Run the installer and approve the Windows prompts.
 4. Start RigFlare from the Start menu or desktop shortcut.
 
@@ -36,13 +36,17 @@ RigFlare targets 64-bit Windows and installs for the current user under `%LOCALA
 
 Registered installations check for updates at startup and every 12 hours.
 
-- **0.2.4-alpha is a manual-only preview:** the complete automatic update
-  handoff has not been validated for this release. Download it manually; it
-  will not be offered as an automatic update.
+- **0.2.4-alpha is offered to registered 0.2.1 installations.** The complete
+  production-identity update handoff and real reboot recovery remain untested.
 - RigFlare shows the release changelog before installing.
 - Installation requires your approval.
 - The downloaded installer is verified against RigFlare's RSA public key.
-- A verified previous installation is retained as a backup.
+- A copy of the previous application installation is retained; it does not
+  back up settings, sessions or clips.
+
+Save any replay, stop recording and back up your data before updating.
+Interrupted updates may need recovery; see the
+[recovery instructions](https://github.com/Rzeto23/RigFlare/releases/tag/v0.2.4-alpha).
 
 If a future release is not offered automatically, download it manually from [GitHub Releases](https://github.com/Rzeto23/RigFlare/releases).
 
